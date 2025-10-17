@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Puzzle Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #000;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            touch-action: none; /* Отключаем стандартные жесты на мобильных */
+        }
+        
+        #game-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* Стили для мобильных устройств */
+        @media (max-width: 768px) {
+            body {
+                -webkit-user-select: none;
+                -moz-user-select: none;
+                -ms-user-select: none;
+                user-select: none;
+            }
+        }
+        
+        
+        @media (min-width: 769px) and (max-width: 1199px) {
+            #game-container {
+                padding: 20px;
+            }
+        }
+        
+        
+        @media (min-width: 1200px) {
+            #game-container {
+                border: 2px solid #333;
+                border-radius: 10px;
+                overflow: hidden;
+                max-width: 1920px;
+                max-height: 1080px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
